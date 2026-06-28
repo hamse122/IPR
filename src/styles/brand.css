@@ -1,0 +1,16 @@
+:root {
+  --color-primary: #3f67f1;
+  --color-primary-hover: #3458d4;
+  --color-primary-light: #6b8af5;
+  --color-primary-soft: #526df3;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-gray-light: #d4d9e6;
+  --color-text: #000000;
+  --color-text-muted: #4a4a4a;
+}
+
+body {
+  color: var(--color-text);
+  background-color: var(--color-white);
+}

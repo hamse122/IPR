@@ -1,0 +1,74 @@
+.sidr {
+  display: block;
+  position: fixed;
+  top: 0;
+  height: 100%;
+  z-index: 999999;
+  width: 230px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-size: 16px;
+  background: #3F67F1;
+  color: #fff;
+}
+.sidr.right {
+  left: auto;
+  right: -230px;
+}
+.sidr.left {
+  left: -230px;
+  right: auto;
+}
+.sidr ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.sidr ul li {
+  display: block;
+  margin: 0;
+}
+.sidr ul li:hover, .sidr ul li.active, .sidr ul li.sidr-class-active {
+
+}
+.sidr ul li:hover > a,
+.sidr ul li:hover > span, .sidr ul li.active > a,
+.sidr ul li.active > span, .sidr ul li.sidr-class-active > a,
+.sidr ul li.sidr-class-active > span {
+
+}
+.sidr ul li a,
+.sidr ul li span {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  border-top: 1px solid #135b99;
+    line-height: 2em;
+}
+.sidr ul li a::before {
+    content: '- ';
+}
+.sidr > ul > li > a::before {
+    content: '';
+}
+
+.sidr > ul > li > ul > li > a::before {
+    content: '';
+}
+
+.sidr ul li a:hover
+{
+background-color: #000;
+}
+
+.sidr ul > li > a {
+  padding: 0 15px;    
+}
+
+.sidr ul > li > ul > li > a {
+  padding: 0 15px 0 30px;    
+}
+
+.sidr ul > li > ul > li > ul > li > a {
+  padding: 0 15px 0 45px;    
+}

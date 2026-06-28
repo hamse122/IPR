@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'Hind Md';
+  src: url('/fonts/Hind-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hind Li';
+  src: url('/fonts/Hind-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Karla Bo It';
+  src: url('/fonts/Karla-BoldItalic.woff2') format('woff2');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Karla Bo';
+  src: url('/fonts/Karla-Bold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hind Rg';
+  src: url('/fonts/Hind-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hind Sb';
+  src: url('/fonts/Hind-Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Karla It';
+  src: url('/fonts/Karla-Italic.woff2') format('woff2');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Hind Bo';
+  src: url('/fonts/Hind-Bold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Karla Rg';
+  src: url('/fonts/Karla-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}

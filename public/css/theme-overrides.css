@@ -1,0 +1,45 @@
+/* IPR brand theme overrides */
+
+.homeslidercontainer .summarycontent,
+.footertopcontainer,
+.footerbottomcontainer,
+.tabset > label:hover,
+.tabset > input:checked + label {
+  background-color: var(--color-primary, #3f67f1) !important;
+}
+
+.coloredbox {
+  background-color: var(--color-primary-soft, #526df3) !important;
+}
+
+.coloredboxlinks a,
+.coloredboxlinks .inert-btn--coloredbox {
+  background-color: var(--color-primary-light, #6b8af5) !important;
+}
+
+.footersubscribe a:hover,
+.footersubscribe .inert-btn--subscribe:hover,
+.viewalllink a:hover,
+.viewalllink .inert-btn--viewall:hover,
+.inert-btn--subscribe:hover,
+.inert-btn--viewall:hover {
+  background-color: var(--color-primary-hover, #3458d4) !important;
+}
+
+.backtotopbtn:hover,
+.backtotopbtn:active {
+  background-color: var(--color-primary, #3f67f1) !important;
+}
+
+.mainheading h2::before,
+.mainheading h2::after {
+  border-color: var(--color-gray-light, #d4d9e6) !important;
+}
+
+.searchbox input {
+  border-color: var(--color-gray-light, #d4d9e6);
+}
+
+.summarybox {
+  border: 1px solid var(--color-gray-light, #d4d9e6);
+}
